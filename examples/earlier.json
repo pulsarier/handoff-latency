@@ -1,0 +1,26 @@
+{
+  "start": "2026-01-09T10:00-05:00",
+  "steps": [
+    {
+      "name": "Prepare",
+      "zone": "America/New_York",
+      "minutes": 60,
+      "open": "09:00",
+      "close": "17:00"
+    },
+    {
+      "name": "Review",
+      "zone": "Europe/London",
+      "minutes": 30,
+      "open": "09:00",
+      "close": "17:00"
+    },
+    {
+      "name": "Publish",
+      "zone": "Asia/Kolkata",
+      "minutes": 30,
+      "open": "09:00",
+      "close": "17:00"
+    }
+  ]
+}

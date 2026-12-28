@@ -1,0 +1,15 @@
+{
+  "start": "2026-11-01T01:00-04:00",
+  "steps": [
+    {
+      "name": "Support",
+      "zone": "America/New_York",
+      "minutes": 120,
+      "open": "01:00",
+      "close": "04:00",
+      "days": [
+        7
+      ]
+    }
+  ]
+}
